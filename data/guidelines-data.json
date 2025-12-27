@@ -1,0 +1,102 @@
+{
+  "guidelines": [
+    {
+      "department": "internal-medicine",
+      "title": "Acute Coronary Syndrome",
+      "description": "National guideline for diagnosis and management of ACS",
+      "type": "national",
+      "url": "pages/guidelines/internal-medicine-national.html"
+    },
+    {
+      "department": "internal-medicine",
+      "title": "Acute Coronary Syndrome",
+      "description": "WCSH adapted guideline for ACS management",
+      "type": "wcsh",
+      "url": "pages/guidelines/internal-medicine-wcsh.html"
+    },
+    {
+      "department": "surgery",
+      "title": "Perioperative Antibiotic Prophylaxis",
+      "description": "National surgical infection prevention guideline",
+      "type": "national",
+      "url": "pages/guidelines/surgery-national.html"
+    },
+    {
+      "department": "surgery",
+      "title": "Perioperative Antibiotic Prophylaxis",
+      "description": "WCSH surgical antibiotic protocol",
+      "type": "wcsh",
+      "url": "pages/guidelines/surgery-wcsh.html"
+    },
+    {
+      "department": "pediatrics",
+      "title": "Integrated Management of Childhood Illness (IMCI)",
+      "description": "National pediatric clinical guideline",
+      "type": "national",
+      "url": "pages/guidelines/pediatrics-national.html"
+    },
+    {
+      "department": "pediatrics",
+      "title": "Integrated Management of Childhood Illness (IMCI)",
+      "description": "WCSH pediatric guideline implementation",
+      "type": "wcsh",
+      "url": "pages/guidelines/pediatrics-wcsh.html"
+    },
+    {
+      "department": "gyne-obs",
+      "title": "Management of Postpartum Hemorrhage",
+      "description": "National obstetric emergency guideline",
+      "type": "national",
+      "url": "pages/guidelines/gyne-obs-national.html"
+    },
+    {
+      "department": "gyne-obs",
+      "title": "Management of Postpartum Hemorrhage",
+      "description": "WCSH obstetric emergency protocol",
+      "type": "wcsh",
+      "url": "pages/guidelines/gyne-obs-wcsh.html"
+    },
+    {
+      "department": "nursing",
+      "title": "Medication Administration Safety",
+      "description": "National nursing safety guideline",
+      "type": "national",
+      "url": "pages/guidelines/nursing-national.html"
+    },
+    {
+      "department": "nursing",
+      "title": "Medication Administration Safety",
+      "description": "WCSH nursing medication safety protocol",
+      "type": "wcsh",
+      "url": "pages/guidelines/nursing-wcsh.html"
+    },
+    {
+      "department": "pharmacy",
+      "title": "Rational Drug Use",
+      "description": "National pharmaceutical practice guideline",
+      "type": "national",
+      "url": "pages/guidelines/pharmacy-national.html"
+    },
+    {
+      "department": "pharmacy",
+      "title": "Rational Drug Use",
+      "description": "WCSH pharmacy operational guideline",
+      "type": "wcsh",
+      "url": "pages/guidelines/pharmacy-wcsh.html"
+    },
+    {
+      "department": "ict",
+      "title": "Health Information System Governance",
+      "description": "National digital health governance guideline",
+      "type": "national",
+      "url": "pages/guidelines/ict-national.html"
+    },
+    {
+      "department": "ict",
+      "title": "Health Information System Governance",
+      "description": "WCSH ICT governance and SOPs",
+      "type": "wcsh",
+      "url": "pages/guidelines/ict-wcsh.html"
+    }
+  ]
+}

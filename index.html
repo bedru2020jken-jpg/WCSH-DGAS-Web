@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FF6B35">
+    <title>WCSH Digital Guideline Access System (DGAS)</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="images/app-icon.png">
+</head>
+<body>
+    <!-- Orange Top Bar with Search -->
+    <header class="top-bar">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search guidelines, procedures, protocols..." class="search-input">
+                <button class="search-btn" id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>HOME</span>
+                </a>
+
+                <!-- CED with always-visible submenu -->
+                <div class="nav-group">
+                    <div class="nav-group-header">
+                        <i class="fas fa-building"></i>
+                        <span>CED</span>
+                    </div>
+                    <div class="nav-submenu-always">
+                        <a href="pages/ced/ccd.html" class="nav-subitem">
+                            <i class="fas fa-user-md"></i>
+                            <span>CCD</span>
+                        </a>
+                        <a href="pages/ced/qiicd.html" class="nav-subitem">
+                            <i class="fas fa-chart-line"></i>
+                            <span>QIICD</span>
+                        </a>
+                        <a href="pages/ced/adceo.html" class="nav-subitem">
+                            <i class="fas fa-users-cog"></i>
+                            <span>ADCEO</span>
+                        </a>
+                        <a href="pages/ced/ced-office.html" class="nav-subitem">
+                            <i class="fas fa-briefcase"></i>
+                            <span>CED OFFICE</span>
+                        </a>
+                        <a href="pages/ced/strategy-affairs.html" class="nav-subitem">
+                            <i class="fas fa-chess"></i>
+                            <span>STRATEGY AFFAIRS</span>
+                        </a>
+                    </div>
+                </div>
+
+                <a href="pages/wcsh-sops.html" class="nav-item">
+                    <i class="fas fa-file-alt"></i>
+                    <span>WCSH SOPs, POLICIES & PROCEDURES</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Title Section -->
+            <section class="title-section">
+                <h1 class="main-title">WCSH DIGITAL GUIDELINE ACCESS SYSTEM</h1>
+                <p class="subtitle">(DGAS)</p>
+            </section>
+
+            <!-- Description Section -->
+            <section class="description-section">
+                <div class="description-card">
+                    <h2>Welcome to DGAS</h2>
+                    <p>The WCSH Digital Guideline Access System (DGAS) is your comprehensive digital platform for accessing clinical guidelines, medical protocols, and healthcare procedures. Our system provides healthcare professionals with instant access to evidence-based medical guidelines, standardized procedures, and up-to-date clinical protocols.</p>
+                    <p>DGAS is designed to support clinical decision-making, enhance patient safety, and improve the quality of care delivery across all departments.</p>
+                </div>
+            </section>
+
+            <!-- Hospital Image (Oval) with Gallery Link -->
+            <section class="hospital-image-section">
+                <div class="oval-image-container" id="hospital-image">
+                    <img src="images/hospital-main.jpg" alt="WCSH Hospital" class="oval-image" onerror="this.src='https://via.placeholder.com/400x300/FF6B35/FFFFFF?text=WCSH+Hospital'">
+                    <div class="image-overlay">
+                        <i class="fas fa-images"></i>
+                        <p>Click to view gallery</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Round Button to CED -->
+            <section class="cta-section">
+                <a href="pages/ced/ced.html" class="round-btn-medium">
+                    <i class="fas fa-arrow-right"></i>
+                    <span>Enter CED</span>
+                </a>
+            </section>
+
+            <!-- Popular Guidelines -->
+            <section class="popular-section">
+                <h3><i class="fas fa-star"></i> Popular Guidelines</h3>
+                <div class="popular-grid" id="popular-grid">
+                    <div class="guideline-card-mini">
+                        <i class="fas fa-file-medical"></i>
+                        <h4>Emergency Protocols</h4>
+                        <p>Updated: Dec 2024</p>
+                    </div>
+                    <div class="guideline-card-mini">
+                        <i class="fas fa-procedures"></i>
+                        <h4>Surgical Guidelines</h4>
+                        <p>Updated: Dec 2024</p>
+                    </div>
+                    <div class="guideline-card-mini">
+                        <i class="fas fa-baby"></i>
+                        <h4>Pediatric Care</h4>
+                        <p>Updated: Nov 2024</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recently Viewed Guidelines -->
+            <section class="recent-section" id="recent-section" style="display: none;">
+                <h3><i class="fas fa-history"></i> Recently Viewed</h3>
+                <div class="recent-grid" id="recent-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Bottom Footer Bar with Orange Accent -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>WCSH Hospital</h3>
+                    <p><i class="fas fa-envelope"></i> Email: <a href="mailto:info@wcshhospital.com">info@wcshhospital.com</a></p>
+                    <p><i class="fas fa-envelope"></i> HIH Email: <a href="mailto:WCSH-HIH@gmail.com">WCSH-HIH@gmail.com</a></p>
+                    <p><i class="fas fa-globe"></i> Website: <a href="https://worabecsh.org" target="_blank">worabecsh.org</a></p>
+                </div>
+                <div class="footer-links">
+                    <a href="pages/about.html">About DGAS</a>
+                    <a href="pages/help.html">Help & Support</a>
+                    <a href="pages/contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WCSH Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
